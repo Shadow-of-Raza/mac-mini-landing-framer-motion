@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@source "../index.html";
+@source "./**/*.{js,ts,jsx,tsx}";
+
+@utility hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  html {
+    @apply smooth-scroll;
+  }
+}
